@@ -55,6 +55,10 @@ Everything that uses distance now works: `getAverageDistance()`, `waitUntilDista
 2. **The whole-number trap:** `1 / 2` prints **0**. When both sides of `/` are `int`s, Java does whole-number division and throws away the remainder. `1.0 / 2` prints **0.5**. In our code, `WHEEL_CIRCUMFERENCE_METERS` is already a `double` (it came from `Math.PI`), so `WHEEL_CIRCUMFERENCE_METERS / 585` would still be right. But writing `585.0` makes "this is a decimal number" obvious, and protects against a future edit like `1 / COUNTS_PER_WHEEL_REV`.
 3. **Unit-less constants:** things like `TURN_KP` or `MIN_TURN_SPEED` are fractions of full motor power (0 to 1), so there's no unit to write. The comment above each one says what it is.
 
+## Skipped this lesson?
+
+Replace the `METERS_PER_COUNT` line in `Drivetrain.java` with the two lines from **The code** above, and run the Lesson 2 check. Driving a distance (Lesson 9 and the final project) needs it.
+
 ---
 
 Next: [Lesson 3: Decisions](Lesson-03-Decisions)

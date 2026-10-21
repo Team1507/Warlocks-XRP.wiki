@@ -43,24 +43,16 @@
 4. **Skipping a lesson:** each solution page ends with a block you can paste in so later lessons and the project still work.
 5. **Students call the drivetrain; they don't write it.** `driveStraight`, `turnBy`, `stop`... are given, like swerve in 1507Base. The line follower (Lesson 11) is the one place they make driving decisions, and it's only `if`/`else`.
 
-## Code changes still to make (as each lesson is built)
+## Where each lesson's code is (all in `main` now)
 
-| Lesson | Change |
-|---|---|
-| 3 | Add `kSensors.CLOSE_METERS`; stub `Sensors.isObjectClose()` and a new `getRangeZone()` |
-| 4 | Stub `Sensors.isLeftOnLine()` / `isRightOnLine()` / `isOnLine()` / `isOnMarker()` (currently pre-written) |
-| 5 | Lesson check is self-check; no stub beyond the threshold constant |
-| 6 | Stub `Arm.wave(times)` |
-| 7 | Lesson check presses simulated gamepad buttons and checks the command runs |
-| 8 | TemplateAuto is already the stub |
-| 10 | Add `AutoSequence.waitUntil(condition)`; remove the pre-written `waitUntilRange` / `waitUntilMarker` steps |
-| 11 | Replace Drivetrain's PID `followLine` with a student stub in `RobotBehaviors`; the PID version goes on the solution page as "the advanced version" |
-| Project | A test that every student's course auto builds (already covered by AutoRoutinesTest) |
+Every stub and check is in place; see the table in the [Mentor Guide](Mentor-Guide#one-branch-for-every-lesson). The checks were verified both ways: they fail with the placeholders, and pass with a correct solution for every lesson.
 
 ## Status
 
 | Lesson | Wiki page | Solution | Code stub + check |
 |---|---|---|---|
 | 1, 2 | ✅ | ✅ | ✅ |
+| 3, 4 | ✅ | ✅ | ✅ |
+| 5–11 | 🚧 placeholder | — | ✅ |
 | Course, Final Project | ✅ | — | — |
-| 3–11, optional | 🚧 placeholder | — | — |
+| Optional extras | 🚧 placeholder | — | (no stub needed) |

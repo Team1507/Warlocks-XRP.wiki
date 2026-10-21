@@ -15,6 +15,37 @@ How the lessons are put together, how to run them, and how to add or update one.
 
 **Never commit solutions to `main`.** Students branch from `main`, so whatever is there is their starting point. If you need a working robot for a demo, keep a branch with the solutions filled in (e.g. `mentor/solutions`), knowing students can see it.
 
+## One branch for every lesson
+
+Each student makes **one** branch, `student/<name>`, in Lesson 1, and does **every** lesson on it. Nothing gets commented in or out:
+
+- **Every lesson's placeholder is already in `main`.** Each one is wrong but safe: the code builds and the robot runs, it just doesn't do that lesson's job yet (e.g. `isObjectClose()` always says `false`).
+- **Lesson checks aren't part of the normal build**, so a branch with unfinished lessons still builds green on GitHub.
+- **Lessons build on each other on the same branch.** Lesson 11's line follower uses the Lesson 4 methods the student wrote; Lesson 10's autos use their Lesson 3 method. If a student skipped a lesson, paste in the code block from that lesson's solution page.
+
+| Lesson | Where the student writes | Check |
+|---|---|---|
+| 1 | `Robot.java`: `PROGRAMMER_NAME` | `Lesson01Test` |
+| 2 | `subsystems/Drivetrain.java`: `METERS_PER_COUNT` | `Lesson02Test` |
+| 3 | `subsystems/Sensors.java`: `isObjectClose()`, `getRangeZone()` | `Lesson03Test` |
+| 4 | `subsystems/Sensors.java`: `isBlack()`, `isLeftOnLine()`, `isRightOnLine()`, `isOnLine()`, `isOnMarker()` | `Lesson04Test` |
+| 5 | `subsystems/Sensors.java`: `periodic()`; `Constants.java`: `LINE_THRESHOLD` | self-check on the robot |
+| 6 | `subsystems/Arm.java`: `wave(times)` | `Lesson06Test` |
+| 7 | `teleop/DriverTeleop.java`: B and X buttons | `Lesson07Test` |
+| 8 | `auto/routines/TemplateAuto.java` | `Lesson08Test` |
+| 9 | New autos (copies of TemplateAuto) using `waitUntilDistance` | mini challenges |
+| 10 | New autos using `.waitUntil(() -> ...)` | mini challenges |
+| 11 | `RobotBehaviors.java`: `followLine(...)` | `Lesson11Test` + mini challenges |
+| Project | A new auto, e.g. `AlexCourseAuto` | the course |
+
+### Changing `main` after students have branched
+
+Students got a copy of `main` on the day they branched. To give them a later change, they run `git fetch` and then `git merge origin/main` on their branch. To keep that painless:
+
+- **Add, don't rewrite.** New files and new methods merge cleanly. Changing a line a student has already edited (a stub they filled in) causes a merge conflict.
+- **Never change a stub after students have started that lesson.** Fix the wiki page instead, or tell students the fix.
+- Before the season starts, finish the code for all lessons (it's in place now) so nobody needs to merge at all.
+
 ## Before the first session
 
 - [ ] Every student laptop has **WPILib 2027 alpha 7** and **Git** installed
