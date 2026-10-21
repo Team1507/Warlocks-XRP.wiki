@@ -51,8 +51,6 @@ Every stub and check is in place; see the table in the [Mentor Guide](Mentor-Gui
 
 | Lesson | Wiki page | Solution | Code stub + check |
 |---|---|---|---|
-| 1, 2 | ✅ | ✅ | ✅ |
-| 3, 4 | ✅ | ✅ | ✅ |
-| 5–11 | 🚧 placeholder | — | ✅ |
+| 1–11 | ✅ | ✅ | ✅ (5, 9, 10 are checked on the robot) |
 | Course, Final Project | ✅ | — | — |
 | Optional extras | 🚧 placeholder | — | (no stub needed) |
