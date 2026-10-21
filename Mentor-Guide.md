@@ -1,6 +1,6 @@
 # Mentor Guide
 
-How the lessons are put together, how to run them, and how to add or update one.
+How the lessons are put together, how to run them, and how to add or update one. For **what** each lesson teaches, see the [Lesson Plan](Lesson-Plan).
 
 ## How it fits together
 
@@ -21,6 +21,7 @@ How the lessons are put together, how to run them, and how to add or update one.
 - [ ] Every student has a GitHub account, added to Team1507/Warlocks-XRP with **write** access (needed to push their branch). Write access also lets them edit the wiki; the wiki's history lets you undo any change.
 - [ ] Both XRPs are charged, and you know their Wi-Fi names and passwords
 - [ ] One robot run-through yourself: Lesson 1 step 7 (Forward and Back + Driver teleop)
+- [ ] The [course](The-Course) is built (needed from Lesson 5 on for calibration, and Lessons 9–11)
 
 **Running a session (about 1 hour, 2 robots):** 5 minutes intro at the whiteboard, then students work from the lesson page. The robots are a "test station": a student (or pair) goes to a robot when their lesson check passes. Experienced students can skip lessons whose check they can pass quickly, and pair with beginners on robot time.
 
@@ -107,10 +108,4 @@ Next: [Lesson N+1: ...](Lesson-...)
 
 ## Lesson status
 
-| Lesson | Page | Solution | Code stub | Check |
-|---|---|---|---|---|
-| 1 Getting Started | ✅ | ✅ | ✅ `Robot.PROGRAMMER_NAME` | ✅ `Lesson01Test` |
-| 2 Variables and Math | ✅ | ✅ | ✅ `Drivetrain.METERS_PER_COUNT` | ✅ `Lesson02Test` |
-| 3–12 | 🚧 placeholder | — | — | — |
-
-Lessons 3–12 each name an existing exercise in the repo's `docs/exercises.md` to use until their page is written, where one fits.
+See the [Lesson Plan](Lesson-Plan) for the full list, what each lesson's code stub is, and what's built so far.

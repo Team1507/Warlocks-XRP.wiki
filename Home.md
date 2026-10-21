@@ -4,6 +4,10 @@ Welcome! These lessons teach programming on the **XRP**, a small robot built wit
 
 **No programming experience? Start at Lesson 1.** If you worked on robot code last year, skim Lessons 1–2 and do their checks, then go on to the first lesson that teaches something new to you.
 
+## Where you're headed
+
+The lessons end with the **[Final Project](Final-Project)**: program the XRP to drive a [course](The-Course) by itself, using all three of its sensors: the wheel **encoders** to drive a distance, the **ultrasonic** sensor to stop at a wall, and the **line sensors** to follow a line. Every lesson gives you one more tool you'll need.
+
 ## How each lesson works
 
 1. **Read the lesson page** (in the sidebar, in order). Each one explains one idea, then gives you an exercise.

@@ -4,16 +4,12 @@
 
 ## What you'll learn
 
-if / else, booleans, comparisons (`<`, `>=`, `==`), `&&` and `||`
+`if` / `else if` / `else`, comparisons (`<`, `>=`, `==`)
 
 ## The exercise (planned)
 
-Write the joystick **deadband** yourself ("if the stick is closer to 0 than 0.12, use 0"), then write `isStopped()`.
-
-## Until this page is ready
-
-Try **Exercise 1 (Tune the deadband) in docs/exercises.md** ([open it on GitHub](https://github.com/Team1507/Warlocks-XRP/blob/main/docs/exercises.md)). It covers the same idea.
+Use the **ultrasonic sensor** to decide: write `isObjectClose()`, then a `getRangeZone()` that says FAR, NEAR or TOO CLOSE.
 
 ---
 
-Next: [Lesson 4: Methods](Lesson-04-Methods)
+Next: [Lesson 4: Methods and Booleans](Lesson-04-Methods-and-Booleans)

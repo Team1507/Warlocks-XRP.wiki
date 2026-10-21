@@ -4,16 +4,16 @@
 
 ## What you'll learn
 
-Sequences, the builder pattern, drive steps + wait steps
+Doing things in order; the builder pattern (`.step().step().build()`)
 
 ## The exercise (planned)
 
-Fill in `TemplateAuto`, then rebuild the 2026 autos (distance, drive-to-wall-and-turn, follow the line) from their descriptions.
+Fill in `TemplateAuto`: drive by time, turn, move the arm.
 
 ## Until this page is ready
 
-Try **Exercise 3 (Write your own auto from the template) in docs/exercises.md** ([open it on GitHub](https://github.com/Team1507/Warlocks-XRP/blob/main/docs/exercises.md)). It covers the same idea.
+Try **Exercise 3 (Write your own auto from the template)** in [docs/exercises.md](https://github.com/Team1507/Warlocks-XRP/blob/main/docs/exercises.md). It covers the same idea.
 
 ---
 
-Next: [Lesson 9: Feedback Control](Lesson-09-Feedback-Control)
+Next: [Lesson 9: Driving a Distance](Lesson-09-Driving-a-Distance)
